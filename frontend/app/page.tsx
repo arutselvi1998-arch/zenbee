@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useState, FormEvent } from "react";
 import StudioViews from "./studio-views";
 import AuthGate from "./auth-gate";
+import AutomationStatus from "./automation-status";
 import "./studio.css";
 import {
   AudioLines,
@@ -385,10 +386,7 @@ function Dashboard() {
                         <option value="168">7 days before</option>
                       </select>
                     </label>
-                    <p className="micro-note">
-                      Saves a one-time publishing plan. Story generation is
-                      started manually in this version.
-                    </p>
+                    <AutomationStatus className="micro-note" />
                   </>
                 )}
                 <div className="modal-actions">

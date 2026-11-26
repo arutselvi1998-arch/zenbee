@@ -18,6 +18,7 @@ import SettingsWorkspace, {
 import "./settings.css";
 import ProductionWorkspace from "./production-workspace";
 import PublishingWorkspace from "./publishing-workspace";
+import AutomationStatus from "./automation-status";
 
 import { FormEvent, useEffect, useRef, useState } from "react";
 import {
@@ -4509,10 +4510,7 @@ function EpisodeCreate({
                   <option value="168">7 days before publishing</option>
                 </select>
               </label>
-              <p className="z-help-text">
-                Plans are saved to your database. Story generation is started
-                manually; automated workers and publishing are not connected.
-              </p>
+              <AutomationStatus />
             </div>
           </section>
         </div>
